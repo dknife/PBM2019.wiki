@@ -18,7 +18,7 @@
 ### 강의 노트
 
 
-[강의 0 - 물리기반 모델링의 소개]()
+[강의 0 - 물리기반 모델링의 소개](https://github.com/dknife/PBM2019/raw/master/LecGP01_basics.pdf)
 
 [강의 1 - 애니메이션과 시간]()
 
