@@ -20,7 +20,7 @@
 
 [강의 0 - 물리기반 모델링의 소개](https://github.com/dknife/PBM2019/raw/master/LecGP01_basics.pdf)
 
-[강의 1 - 애니메이션과 시간]()
+[강의 1 - 애니메이션과 시간](https://github.com/dknife/PBM2019/raw/master/%EA%B0%95%EC%9D%981%20%EC%8B%9C%EA%B0%84%EA%B3%BC%20Kinematics%EC%9D%98%20%EC%9D%B4%ED%95%B4/%EA%B0%95%EC%9D%98%201.pptx)
 
 
 ### 실습 1
