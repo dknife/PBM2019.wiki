@@ -56,7 +56,7 @@
 
 ### 실습 1
 
-[[실습 1-1 - 기본 그리기|2019pbm0101]]
+[[실습 1-1 - 기본 그리기]](https://github.com/dknife/PBM2019/tree/master/ExCode/Ex02_Engine/01_SimpleEngine)
 
 [[실습 1-2 - 그리기 개선|2019pbm0102]]
 
