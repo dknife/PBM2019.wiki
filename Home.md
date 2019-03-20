@@ -52,7 +52,7 @@
 
 [[실습 2-1 - 간단한 시뮬레이션 환경]](https://github.com/dknife/PBM2019/tree/master/ExCode/Ex02_Engine/01_SimpleEngine)
 
-[[실습 2-2 - 움직이는 공 1|2019pbm0202]
+[[실습 2-2 - 움직이는 공 1|2019pbm0202]]
 
 
 ### 실습 1
