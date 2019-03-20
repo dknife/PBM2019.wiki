@@ -19,6 +19,8 @@
 
 [강의 1 - 애니메이션과 시간](https://github.com/dknife/PBM2019/raw/master/%EA%B0%95%EC%9D%981%20%EC%8B%9C%EA%B0%84%EA%B3%BC%20Kinematics%EC%9D%98%20%EC%9D%B4%ED%95%B4/%EA%B0%95%EC%9D%98%201.pptx)
 
+[강의 2 - 운동학적 동작 생성](https://github.com/dknife/PBM2019/blob/master/%EA%B0%95%EC%9D%982%20Dynamics%20%EA%B8%B0%EB%B3%B8/%EA%B0%95%EC%9D%98%202.pptx)
+
 #### 실습 환경
 
 [Python](https://www.python.org/downloads/) download and install
