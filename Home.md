@@ -21,7 +21,7 @@
 
 [강의 2 - 운동학적 동작 생성](https://github.com/dknife/PBM2019/raw/master/%EA%B0%95%EC%9D%982%20Dynamics%20%EA%B8%B0%EB%B3%B8/%EA%B0%95%EC%9D%98%202.pptx)
 
-[강의 3 - 역학을 이용한 동작 생성]()
+[강의 3 - 역학을 이용한 동작 생성](https://github.com/dknife/PBM2019/blob/master/%EA%B0%95%EC%9D%983%20Dynamics%202/Lec3_GP_Dynamics.pdf)
 
 #### 실습 환경
 
