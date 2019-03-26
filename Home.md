@@ -52,6 +52,8 @@
 ### 실습 3
 
 [개선된 엔진](https://github.com/dknife/PBM2019/tree/master/ExCode/Ex03_Dinamics/TUGameEngine)
+* 프로젝트 폴더에 TUGameEngine 하위 폴더를 만들어 위의 코드를 모두 복사해 넣는다.
+
 
 ### 실습 2
 
