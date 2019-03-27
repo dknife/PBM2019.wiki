@@ -59,6 +59,9 @@
 
 [[실습 3-2 - 카메라 제어 추가|2019pbm0302]]
 
+[[실습 3-3 - 포탄에 항력 적용|2019pbm0303]]
+
+
 ### 실습 2
 
 [[실습 2-1 - 간단한 시뮬레이션 환경]](https://github.com/dknife/PBM2019/tree/master/ExCode/Ex02_Engine/01_SimpleEngine)
