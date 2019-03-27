@@ -57,6 +57,8 @@
 
 [[실습 3-1 - 간단한 엔진 사용|2019pbm0301]]
 
+[[실습 3-2 - 카메라 제어 추가|2019pbm0302]]
+
 ### 실습 2
 
 [[실습 2-1 - 간단한 시뮬레이션 환경]](https://github.com/dknife/PBM2019/tree/master/ExCode/Ex02_Engine/01_SimpleEngine)
