@@ -57,6 +57,9 @@
 
 [[실습 4-3 - N 개의 객체가 운동하는 상태|2019pbm0403]]
 
+[[실습 4-4 - N 개의 객체가 서로 만유인력으로 끌리는 운동|2019pbm0404]]
+
+
 ### 실습 3
 
 [개선된 엔진](https://github.com/dknife/PBM2019/tree/master/ExCode/Ex03_Dinamics/TUGameEngine)
