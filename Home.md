@@ -23,6 +23,8 @@
 
 [강의 3 - 역학을 이용한 동작 생성](https://github.com/dknife/PBM2019/raw/master/%EA%B0%95%EC%9D%983%20Dynamics%202/Lec3_GP_Dynamics.pdf)
 
+[강의 4 - 강체의 운동]https://github.com/dknife/PBM2019/blob/master/%EA%B0%95%EC%9D%985%20%EC%B6%A9%EB%8F%8C%EC%B2%98%EB%A6%AC/Lec5_GP_Collision.pdf)
+
 #### 실습 환경
 
 [Python](https://www.python.org/downloads/) download and install
