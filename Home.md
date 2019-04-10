@@ -53,6 +53,8 @@
 
 ### 실습 5
 
+[[엔진에서 수정된 코드 TUGameEngine/TUGame.py|updatedEngineForRigid2d2019]]
+
 [[실습 5-1 - 2차원 강체 시작 코드|2019pbm0501]]
 
 ### 실습 4
