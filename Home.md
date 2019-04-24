@@ -53,6 +53,10 @@
 
 ### 2019 실습 
 
+### 실습 6
+
+[[실습 6-1 - 호버 크래프트|2019pbm0601]]
+
 ### 실습 5
 
 [[엔진에서 수정된 코드 TUGameEngine/TUGame.py|updatedEngineForRigid2d2019]]
