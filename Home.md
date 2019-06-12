@@ -35,7 +35,7 @@
 
 [강의 6 - 스프링 댐퍼](https://github.com/dknife/PBM2019/raw/master/%EA%B0%95%EC%9D%986%20%EC%8A%A4%ED%94%84%EB%A7%81%EB%8C%90%ED%8D%BC/Lec6_GP_Springs.pdf)
 
-[강의 7 - PyBullet]()
+[강의 7 - PyBullet](https://github.com/dknife/PBM2019/blob/master/pyBulletAndML.pptx)
 #### 실습 환경
 
 [Python](https://www.python.org/downloads/) download and install
